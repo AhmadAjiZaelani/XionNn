@@ -1,0 +1,6 @@
+// BOT TELE
+module.exports = {
+  BOT_TOKEN: "disiniya", 
+  OWNER_ID: "6552202106", 
+  allowedGroupIds: [-1002401306074, -1002361556670, -1002386380830, -1002415460020, -4514397992], 
+};
